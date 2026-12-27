@@ -27,3 +27,16 @@ The sample groups differ by only a few percentage points, and the generator's bu
 - Word counting misses negation and context. "Not great" counts as positive.
 - The lexicon is small and hand-picked.
 - Groups with few reviews give unstable shares.
+
+## Live app
+
+Runs as a Streamlit app. To host it on Streamlit Community Cloud: sign in at share.streamlit.io with GitHub, choose **New app**, select this repository, branch `main`, and main file `app.py`.
+
+Live link: [add after deployment]
+
+## Run the app locally
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
